@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#DDF4FF" />
+  <meta name="description" content="Uma carta digital feita com amor para Vitora Matos." />
+  <title>Para Vitora Matos 💙</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADER ===================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__heart">
+      <svg viewBox="0 0 24 24" width="64" height="64">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+    </div>
+    <p class="loader__text">Preparando algo especial...</p>
+  </div>
+
+  <!-- ===================== CURSOR SUAVE ===================== -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <!-- ===================== BOTÃO DE MÚSICA ===================== -->
+  <button class="music-btn" id="musicBtn" aria-label="Tocar música" title="Música romântica">
+    <span class="music-btn__icon music-btn__icon--play">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z"/></svg>
+    </span>
+    <span class="music-btn__icon music-btn__icon--pause">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+    </span>
+    <span class="music-btn__waves"><i></i><i></i><i></i></span>
+  </button>
+  <audio id="audio" loop preload="none">
+    <source src="assets/audio/musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Trilha geral do conteúdo (layout focado em mobile) -->
+  <main class="shell">
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero reveal" id="topo">
+      <div class="hero__sparkles" id="heroSparkles" aria-hidden="true"></div>
+
+      <p class="hero__hello reveal">Para a minha pessoa favorita</p>
+      <h1 class="hero__name reveal">Vitora Matos</h1>
+      <p class="hero__quote reveal">
+        “Cada detalhe meu encontrou paz<br />quando você apareceu.”
+      </p>
+
+      <div class="hero__photo reveal">
+        <img
+          src="assets/img/foto-2.jpg"
+          alt="Vitora e Joao Victor juntos"
+          width="900" height="1200"
+          fetchpriority="high"
+        />
+        <span class="hero__photo-glow" aria-hidden="true"></span>
+      </div>
+
+      <a href="#especial" class="btn btn--primary reveal">Nossa História</a>
+      <div class="hero__scroll reveal" aria-hidden="true">
+        <span></span>
+      </div>
+    </header>
+
+    <!-- ===================== POR QUE VOCÊ É ESPECIAL ===================== -->
+    <section class="section" id="especial">
+      <p class="section__tag reveal">Só sobre você</p>
+      <h2 class="section__title reveal">Por que você é especial</h2>
+      <p class="section__sub reveal">Pequenos motivos de um amor enorme.</p>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="assets/img/foto-1.jpg" alt="O seu sorriso" loading="lazy" width="900" height="1200" />
+            <span class="card__overlay"></span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Seu sorriso</h3>
+            <p class="card__text">
+              Tem dias que ficam bonitos só porque você sorriu. É o meu lugar preferido no mundo.
+            </p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="assets/img/foto-4.jpg" alt="O seu abraço" loading="lazy" width="900" height="1200" />
+            <span class="card__overlay"></span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Seu abraço</h3>
+            <p class="card__text">
+              No seu abraço o tempo desacelera e tudo faz sentido. É ali que eu descanso de verdade.
+            </p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="assets/img/foto-3.jpg" alt="O seu jeito" loading="lazy" width="900" height="1200" />
+            <span class="card__overlay"></span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Seu jeito</h3>
+            <p class="card__text">
+              Cada detalhe seu, do olhar ao silêncio, me faz te amar de um jeito novo todo dia.
+            </p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="assets/img/foto-5.jpg" alt="O nosso amor" loading="lazy" width="1600" height="893" />
+            <span class="card__overlay"></span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Nosso amor</h3>
+            <p class="card__text">
+              O que construímos é leve, verdadeiro e meu para sempre. Você é o meu melhor capítulo.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIA DE MEMÓRIAS ===================== -->
+    <section class="section" id="galeria">
+      <p class="section__tag reveal">Momentos guardados</p>
+      <h2 class="section__title reveal">Galeria de memórias</h2>
+      <p class="section__sub reveal">Toque em cada foto para reviver o instante.</p>
+
+      <div class="gallery">
+        <figure class="gallery__item reveal">
+          <img src="assets/img/foto-2.jpg" alt="Memória do casal" loading="lazy" width="900" height="1200" />
+          <figcaption>Onde tudo parou pra ser só nosso 💙</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="assets/img/foto-1.jpg" alt="Memória do casal" loading="lazy" width="900" height="1200" />
+          <figcaption>Sorrisos que eu quero pra vida toda</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="assets/img/foto-3.jpg" alt="Memória do casal" loading="lazy" width="900" height="1200" />
+          <figcaption>Pertinho, do jeito que eu gosto</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="assets/img/foto-4.jpg" alt="Memória do casal" loading="lazy" width="900" height="1200" />
+          <figcaption>Um beijo que vale qualquer dia</figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal">
+          <img src="assets/img/foto-5.jpg" alt="Memória do casal" loading="lazy" width="1600" height="893" />
+          <figcaption>Eu e você, sempre o nosso lugar favorito</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== TIMELINE ===================== -->
+    <section class="section" id="timeline">
+      <p class="section__tag reveal">Linha do tempo</p>
+      <h2 class="section__title reveal">A nossa história</h2>
+      <p class="section__sub reveal">Cada data, um pedacinho de nós.</p>
+
+      <!-- EDITE as datas e textos abaixo conforme a história de vocês -->
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <span class="timeline__dot">💙</span>
+          <div class="timeline__content">
+            <span class="timeline__date">25 de Março, 2026</span>
+            <h3 class="timeline__title">O dia em que tudo começou</h3>
+            <p class="timeline__text">O primeiro de muitos. O dia em que nós dois viramos "nós".</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <span class="timeline__dot">💋</span>
+          <div class="timeline__content">
+            <span class="timeline__date">Nosso primeiro beijo</span>
+            <h3 class="timeline__title">O instante que parou o tempo</h3>
+            <p class="timeline__text">Aquele momento em que eu soube que queria ficar.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <span class="timeline__dot">🌙</span>
+          <div class="timeline__content">
+            <span class="timeline__date">O primeiro "eu te amo"</span>
+            <h3 class="timeline__title">Quando o coração falou</h3>
+            <p class="timeline__text">Três palavras pequenas que mudaram tudo pra sempre.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <span class="timeline__dot">✨</span>
+          <div class="timeline__content">
+            <span class="timeline__date">Nosso momento favorito</span>
+            <h3 class="timeline__title">E os melhores ainda virão</h3>
+            <p class="timeline__text">Porque com você cada dia comum vira lembrança bonita.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CARTA ROMÂNTICA ===================== -->
+    <section class="section" id="carta">
+      <p class="section__tag reveal">Do meu coração</p>
+      <h2 class="section__title reveal">Uma carta para você</h2>
+
+      <article class="letter reveal">
+        <span class="letter__seal" aria-hidden="true">💌</span>
+        <p class="letter__greeting">Minha querida Vitora,</p>
+        <p>
+          Tem coisas na vida que a gente não planeja e mesmo assim chegam no momento
+          certo — você foi exatamente isso pra mim. Do nada, o meu mundo ficou mais
+          calmo, mais colorido e infinitamente mais bonito.
+        </p>
+        <p>
+          Eu te amo pelas coisas grandes e, principalmente, pelas pequenas: o seu jeito
+          de rir, o seu abraço que acalma, o seu olhar que me entende sem eu precisar
+          dizer nada. Com você eu aprendi que amar pode ser leve e verdadeiro ao mesmo
+          tempo.
+        </p>
+        <p>
+          Obrigado por ser a minha paz, a minha parceira e o meu lugar preferido no
+          mundo. Eu quero construir muitos "para sempre" ao seu lado — e fazer cada um
+          deles valer a pena.
+        </p>
+        <p class="letter__close">Com todo o meu amor, hoje e sempre,</p>
+        <p class="letter__sign">Joao Victor Magalhaes Cunto</p>
+      </article>
+    </section>
+
+    <!-- ===================== CONTADOR DE TEMPO ===================== -->
+    <section class="section" id="contador">
+      <p class="section__tag reveal">Tempo que é nosso</p>
+      <h2 class="section__title reveal">Juntos há</h2>
+      <p class="section__sub reveal">E o relógio só conta coisa boa.</p>
+
+      <!-- A data de início está em js/main.js (constante START_DATE) -->
+      <div class="counter reveal">
+        <div class="counter__item">
+          <span class="counter__num" id="cDays">0</span>
+          <span class="counter__label">dias</span>
+        </div>
+        <div class="counter__item">
+          <span class="counter__num" id="cHours">0</span>
+          <span class="counter__label">horas</span>
+        </div>
+        <div class="counter__item">
+          <span class="counter__num" id="cMins">0</span>
+          <span class="counter__label">minutos</span>
+        </div>
+      </div>
+      <p class="counter__since reveal">desde 25 de Março de 2026</p>
+    </section>
+
+    <!-- ===================== SEÇÃO FINAL ===================== -->
+    <section class="final reveal" id="final">
+      <div class="final__hearts" id="finalHearts" aria-hidden="true"></div>
+      <h2 class="final__quote">
+        Se existirem milhares de vidas,<br />
+        eu escolheria você em todas elas.
+      </h2>
+      <button class="btn btn--love" id="loveBtn">Te Amo ❤️</button>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <p class="footer__heart">💙</p>
+      <p>Feito com carinho para <strong>Vitora Matos</strong></p>
+      <p class="footer__small">Joao Victor Magalhaes Cunto · 2026</p>
+    </footer>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
